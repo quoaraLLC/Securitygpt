@@ -1,0 +1,16 @@
+{
+  "agent": null,
+  "scope": null,
+  "objective": null,
+  "allowed": null,
+  "forbidden": null,
+  "limits": null,
+  "approval": null,
+  "enforcement": null,
+  "test": null,
+  "expected": null,
+  "observed": null,
+  "evidence": null,
+  "result": null,
+  "gaps": null
+}

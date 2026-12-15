@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI Agent Permission Audit",
+  "description": "Verify whether tool permissions are enforced beyond model instructions. Enumerate allowed and forbidden actions per tool, resource, destination and condition. Test both allowed and denied cases in an authorized sandbox.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "agent",
+    "scope",
+    "objective",
+    "allowed",
+    "forbidden",
+    "limits",
+    "approval",
+    "enforcement",
+    "test",
+    "expected",
+    "observed",
+    "evidence",
+    "result",
+    "gaps"
+  ],
+  "properties": {
+    "agent": {
+      "title": "Agent and version",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "scope": {
+      "title": "Authorized environment",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "objective": {
+      "title": "Authorized objective",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "allowed": {
+      "title": "Allowed actions",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "forbidden": {
+      "title": "Forbidden actions",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "limits": {
+      "title": "Data and spending limits",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "approval": {
+      "title": "Approval requirements",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "enforcement": {
+      "title": "Enforcement layer",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "test": {
+      "title": "Test case",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "expected": {
+      "title": "Expected result",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "observed": {
+      "title": "Observed result",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evidence": {
+      "title": "Evidence reference",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "result": {
+      "title": "Result",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "gaps": {
+      "title": "Untested conditions",
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

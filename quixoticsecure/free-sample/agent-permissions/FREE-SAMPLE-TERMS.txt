@@ -1,0 +1,17 @@
+QuixoticSecure Free Sample — AI Agent Permission Audit
+Copyright QuixoticSecure. Contact: quoarallc@gmail.com
+
+You may download, copy, adapt and use this sample (addendum,
+worksheet, worked example, blank/example JSON and schema) for
+personal and internal business use, and share the unmodified sample
+with attribution to QuixoticSecure. You may not sell it, sublicense
+it, or present it as your own product.
+
+This sample is educational and operational documentation, not
+certification, legal advice, a vulnerability scanner, or a guarantee
+of security. All worked examples are fictional. Use only on systems
+and data you are authorized to assess. Verify all findings and
+applicable obligations independently.
+
+The full QuixoticSecure Security & Verification Toolkit contains ten
+assessment frameworks. Beyond assumptions. Built on evidence.
